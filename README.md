@@ -212,7 +212,7 @@ Object-oriented programming · Data structures and algorithms · Database design
 | Qualification | Institution | Result |
 | :--- | :--- | :--- |
 | MCA, 2024–2026 | Presidency University, Bengaluru | 8.64 CGPA |
-| BCA, 2021–2024 | University of Mysore | 85%, Distinction |
+| BCA, 2021–2024 | University of Mysore | 8.17 CGPA |
 
 ---
 
