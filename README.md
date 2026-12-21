@@ -7,7 +7,7 @@
 Building scalable software, intelligent systems, and meaningful digital experiences.
 
 <p>
-<a href="https://thanusha-portfolio.vercel.app">
+<a href="https://thanushaa-portfolio.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
