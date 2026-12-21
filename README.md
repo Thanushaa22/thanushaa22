@@ -13,14 +13,16 @@
 <a href="https://www.linkedin.com/in/thanusha2233"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:thanushamanjunath2233@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+
 <br/><br/>
 
-<a href="#about-me"><kbd> About </kbd></a>
-<a href="#featured-projects"><kbd> Projects </kbd></a>
-<a href="#tech-stack"><kbd> Tech stack </kbd></a>
-<a href="#experience"><kbd> Experience </kbd></a>
-<a href="#certifications-and-achievements"><kbd> Credentials </kbd></a>
-<a href="#github-activity"><kbd> Activity </kbd></a>
+<div align="center">
+  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-1F1B16?style=for-the-badge&logo=readme&logoColor=D4AF70" alt="About" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/PROJECTS-1F1B16?style=for-the-badge&logo=github&logoColor=D4AF70" alt="Projects" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH_STACK-1F1B16?style=for-the-badge&logo=stackblitz&logoColor=D4AF70" alt="Tech Stack" /></a>
+  <a href="#experience"><img src="https://img.shields.io/badge/EXPERIENCE-1F1B16?style=for-the-badge&logo=linkedin&logoColor=D4AF70" alt="Experience" /></a>
+  <a href="#certifications-and-achievements"><img src="https://img.shields.io/badge/CREDENTIALS-1F1B16?style=for-the-badge&logo=credly&logoColor=D4AF70" alt="Credentials" /></a>
+  <a href="#github-activity"><img src="https://img.shields.io/badge/ACTIVITY-1F1B16?style=for-the-badge&logo=githubactions&logoColor=D4AF70" alt="Activity" /></a>
 
 </div>
 
