@@ -226,7 +226,7 @@ Object-oriented programming · Data structures and algorithms · Database design
 
 **Innovation and open source**
 
-- **Anveshana Innovation Challenge** — award recipient and finalist; JeevanRakshak drone project.
+- **Anveshana Innovation Challenge** — award recipient and finalist
 - **Smart India Hackathon** — qualified for the internal round.
 - **Hacktoberfest** — open-source contributor.
 
