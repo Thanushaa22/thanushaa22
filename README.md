@@ -176,35 +176,46 @@ timeline
 - 🏆 **Anveshana Innovation Challenge**, award recipient
 - 💡 **Smart India Hackathon**, shortlisted in the internal round
 
+
 ## GitHub activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Thanushaa22&show_icons=true&theme=dark_github" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Thanushaa22&show_icons=true&theme=light_github" alt="GitHub statistics" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Thanushaa22&layout=compact&langs_count=6&theme=dark_github" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thanushaa22&layout=compact&langs_count=6&theme=light_github" alt="Most used languages" />
-</picture>
+  <!-- GitHub Statistics -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Thanushaa22&show_icons=true&theme=dark_github" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=Thanushaa22&show_icons=true&theme=light_github" alt="GitHub statistics" />
+  </picture>
+  
+  <!-- Most Used Languages -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Thanushaa22&layout=compact&langs_count=6&theme=dark_github" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thanushaa22&layout=compact&langs_count=6&theme=light_github" alt="Most used languages" />
+  </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Thanushaa22&theme=dark&hide_border=true" />
-  <img src="https://streak-stats.demolab.com/?user=Thanushaa22&theme=default&hide_border=true" alt="Contribution streak" />
-</picture>
+  <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanushaa22/Thanushaa22/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Thanushaa22/Thanushaa22/output/snake.svg" alt="Snake animation over my contribution graph" width="100%" />
-</picture>
+  <!-- Contribution Streak -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Thanushaa22&theme=dark&hide_border=true" />
+    <img src="https://streak-stats.demolab.com/?user=Thanushaa22&theme=default&hide_border=true" alt="Contribution streak" />
+  </picture>
 
-<br/>
+  <br/>
 
-**Thanks for visiting. Always building, always learning.**
+  <!-- Contribution Snake -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thanushaa22/thanushaa22/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Thanushaa22/thanushaa22/output/snake.svg" />
+    <img src="https://raw.githubusercontent.com/Thanushaa22/thanushaa22/output/snake.svg" alt="GitHub contribution snake animation" width="100%" />
+  </picture>
 
-<a href="#top">Back to top</a>
+  <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1B16,100:B08D4F&height=100&section=footer" width="100%" alt="" />
+  **Thanks for visiting. Always building, always learning.**
+
+  <a href="#top">Back to top</a>
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1B16,100:B08D4F&height=100&section=footer" width="100%" alt="" />
 
 </div>
